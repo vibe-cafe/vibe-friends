@@ -1,6 +1,6 @@
 # vibe-friends
 
-`/vibe-friends` slash command + optional statusline ticker for Claude Code — peek at the latest posts from **Vibe Friends**, the community built by [VibeCafé](https://vibecafe.ai), right from your AI coding tool.
+`/vibe-friends` slash command + optional statusline ticker for Claude Code — peek at the latest posts from **Vibe Friends** ([vibefriends.com](https://vibefriends.com)), right from your AI coding tool.
 
 ## Install
 
@@ -97,9 +97,12 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
 
 ## Related
 
+- [VibeFriends](https://vibefriends.com) — the Vibe Coding builder community
+- [Vibe 教程中心 (Vibe Learn)](https://vibefriends.com/learn) — structured hands-on handbooks for AI coding tools
+  - [Google Antigravity 中文教程：认识 2.0 桌面端、IDE 与 agy CLI](https://vibefriends.com/learn/antigravity)
+  - [Antigravity 国内下载、安装登录与「不支持你所在地区」解决指南](https://vibefriends.com/learn/antigravity/region-and-login)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
-- [VibeCafé](https://vibecafe.ai) — the community itself
 
 ## License
 
