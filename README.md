@@ -101,6 +101,7 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
 - [Vibe 教程中心 (Vibe Learn)](https://vibefriends.com/learn) — structured hands-on handbooks for AI coding tools
   - [Google Antigravity 中文教程：认识 2.0 桌面端、IDE 与 agy CLI](https://vibefriends.com/learn/antigravity)
   - [Antigravity 国内下载、安装登录与「不支持你所在地区」解决指南](https://vibefriends.com/learn/antigravity/region-and-login)
+  - [第一个实战闭环：10 分钟从一句话提需求、审阅 Artifact / Diff 到跑起来](https://vibefriends.com/learn/antigravity/first-project-loop)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
 
