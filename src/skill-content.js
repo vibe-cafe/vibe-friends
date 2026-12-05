@@ -1,6 +1,6 @@
 export const SKILL_CONTENT = `---
 name: vibe-friends
-description: 在终端打开 Vibe Friends 社区热帖 TUI（VibeCafé 旗下社区）。
+description: 在终端打开 Vibe Friends 社区热帖 TUI（VibeFriends 旗下社区）。
 ---
 
 # Vibe Friends

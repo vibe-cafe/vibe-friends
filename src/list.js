@@ -2,7 +2,7 @@ import https from 'node:https';
 import http from 'node:http';
 import { URL } from 'node:url';
 
-const DEFAULT_API_URL = 'https://vibecafe.ai';
+const DEFAULT_API_URL = 'https://vibefriends.com';
 
 export async function runList({ sort = 'top', limit = 10 } = {}) {
   const apiUrl = process.env.VIBE_FRIENDS_API_URL || DEFAULT_API_URL;
@@ -29,7 +29,7 @@ function render(posts, sort) {
   if (posts.length === 0) {
     lines.push('Vibe Friends 社区暂无内容。');
     lines.push('');
-    lines.push('上 vibecafe.ai 发第一帖: https://vibecafe.ai');
+    lines.push('上 vibefriends.com 发第一帖: https://vibefriends.com');
     return lines.join('\n');
   }
 
@@ -41,7 +41,7 @@ function render(posts, sort) {
   });
 
   lines.push('');
-  lines.push('来 Vibe Friends 社区参与讨论: https://vibecafe.ai');
+  lines.push('来 Vibe Friends 社区参与讨论: https://vibefriends.com');
   return lines.join('\n');
 }
 

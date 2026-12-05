@@ -1,8 +1,8 @@
 # vibe-friends — agent notes
 
-Independent npm package that installs a `/vibe-friends` skill **and** an optional Claude Code statusline ticker. The skill calls a public read-only endpoint on vibecafe.ai and opens a full-screen TUI overlay (or a markdown list as fallback).
+Independent npm package that installs a `/vibe-friends` skill **and** an optional Claude Code statusline ticker. The skill calls a public read-only endpoint on vibefriends.com and opens a full-screen TUI overlay (or a markdown list as fallback).
 
-This repo deliberately does **not** depend on `@vibe-cafe/vibe-usage` — different purpose, different release cadence, different install story. The two products share a server (vibecafe.ai) but nothing else.
+This repo deliberately does **not** depend on `@vibe-cafe/vibe-usage` — different purpose, different release cadence, different install story. The two products share a server (vibefriends.com) but nothing else.
 
 ## Layout
 
@@ -30,16 +30,16 @@ This repo deliberately does **not** depend on `@vibe-cafe/vibe-usage` — differ
 - **Skill discipline**: SKILL.md tells the host model to **not summarise the TUI session** — the only thing it sees on exit is one line like `[vibe-friends] 浏览了 N 条`, which should pass through verbatim.
 - **No auth.** The endpoint is public. Anyone who can `npx` can see the feed; no key file required.
 - **Alt-screen overlay**: `view.js` uses `\x1b[?1049h` / `\x1b[?1049l` to enter/exit a separate screen buffer so the parent Claude Code TUI restores cleanly. SIGINT/SIGTERM/uncaughtException all run `cleanup()` to guarantee cursor + screen restoration; missing this leaves the user's terminal stuck in raw mode.
-- **API URL override**: `VIBE_FRIENDS_API_URL` env var swaps the base URL — used for local dev against `http://localhost:3000`. Default: `https://vibecafe.ai`.
-- **999-only posts** show a placeholder title (`[$999 Club 会员专属，请登录阅读]`) in the list. The link still resolves to vibecafe.ai where Clerk decides what to render. Redaction lives **server-side** in `/api/news/public/route.ts` — never trust client-side filtering.
+- **API URL override**: `VIBE_FRIENDS_API_URL` env var swaps the base URL — used for local dev against `http://localhost:3000`. Default: `https://vibefriends.com`.
+- **999-only posts** show a placeholder title (`[$999 Club 会员专属，请登录阅读]`) in the list. The link still resolves to vibefriends.com where Clerk decides what to render. Redaction lives **server-side** in `/api/news/public/route.ts` — never trust client-side filtering.
 
 ## Naming
 
-`VibeCafé` is the company. `Vibe Friends` is the community brand (always spelled with a space). `Vibe Usage` is the sibling product. Use these spellings in all user-facing text.
+`VibeFriends` (formerly `VibeCafé`) is the company/platform brand. `Vibe Friends` is the community brand (always spelled with a space). `Vibe Usage` is the sibling product. Use these spellings in all user-facing text.
 
 ## Server contract
 
-`GET https://vibecafe.ai/api/news/public?sort=top|new&limit=N`
+`GET https://vibefriends.com/api/news/public?sort=top|new&limit=N`
 
 Response:
 ```json
@@ -52,7 +52,7 @@ Response:
       "score": 12,
       "commentCount": 3,
       "createdAt": "ISO-8601",
-      "url": "https://vibecafe.ai/item/<id>"
+      "url": "https://vibefriends.com/item/<id>"
     }
   ]
 }
@@ -92,5 +92,5 @@ At each Claude turn boundary, `statusline.js`:
 ## Not in scope
 
 - No personalisation (no "posts I voted") — would require auth, defeats zero-friction install.
-- No write actions (no vote / comment) — those go to vibecafe.ai.
+- No write actions (no vote / comment) — those go to vibefriends.com.
 - No realtime ticker — Claude Code statusline only refreshes on turn boundaries, that's a hard upstream constraint.

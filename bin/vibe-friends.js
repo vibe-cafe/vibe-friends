@@ -21,7 +21,7 @@ function extractOption(args, name) {
 
 function printHelp() {
   console.log(`
-  vibe-friends — Vibe Friends 社区 (VibeCafé) 的 /vibe-friends skill + statusline
+  vibe-friends — Vibe Friends 社区 (VibeFriends) 的 /vibe-friends skill + statusline
 
   Skill (主动 TUI):
     npx @vibe-cafe/vibe-friends                  Install /vibe-friends skill

@@ -1,4 +1,4 @@
-const DEFAULT_API_URL = 'https://vibecafe.ai';
+const DEFAULT_API_URL = 'https://vibefriends.com';
 
 export function apiBase() {
   return process.env.VIBE_FRIENDS_API_URL || DEFAULT_API_URL;

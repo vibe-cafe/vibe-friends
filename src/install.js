@@ -37,7 +37,7 @@ function tildePath(absPath) {
 
 export function runInstall({ remove = false } = {}) {
   console.log();
-  console.log('  Vibe Friends — VibeCafé 社区 /vibe-friends skill 安装器');
+  console.log('  Vibe Friends — VibeFriends 社区 /vibe-friends skill 安装器');
   console.log();
   console.log('  检测到的工具:');
   for (const t of SKILL_TARGETS) {

@@ -9,7 +9,7 @@ npx @vibe-cafe/vibe-friends                  # active: install /vibe-friends ski
 npx @vibe-cafe/vibe-friends statusline       # passive: footer one-liner ticker (Claude Code)
 ```
 
-No account, no API key, no setup. Calls a public read-only endpoint on vibecafe.ai.
+No account, no API key, no setup. Calls a public read-only endpoint on vibefriends.com.
 
 ## Active — `/vibe-friends`
 
@@ -87,7 +87,7 @@ VIBE_FRIENDS_API_URL=http://localhost:3000 node bin/vibe-friends.js list
 
 ## $999 Club posts
 
-Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专属，请登录阅读]`) in the public feed. The link still works — clicking opens vibecafe.ai where the normal auth check decides what you can read.
+Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专属，请登录阅读]`) in the public feed. The link still works — clicking opens vibefriends.com where the normal auth check decides what you can read.
 
 ## Roadmap (not yet)
 
