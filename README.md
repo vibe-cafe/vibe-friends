@@ -107,6 +107,8 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [模型档位与推理强度怎么选：Gemini 4 各档位、/effort 与 /boost](https://vibefriends.com/learn/antigravity/models-and-effort)
   - [习惯在原编辑器干活？Antigravity IDE 与 VS Code / JetBrains / Zed 插件指南](https://vibefriends.com/learn/antigravity/ide-extensions)
   - [给 AI 装专用技能包：Antigravity Skills 渐进式加载与自建技能实战](https://vibefriends.com/learn/antigravity/skills-custom-workflows)
+  - [接管浏览器与外部工具：Chrome 自动点测录屏、mcp_config.json 与 Hooks](https://vibefriends.com/learn/antigravity/browser-mcp-hooks)
+  - [终端极客流：agy CLI 命令行模式、-p 无头批处理与 SSH 远程开发](https://vibefriends.com/learn/antigravity/agy-cli-and-ssh)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
 
