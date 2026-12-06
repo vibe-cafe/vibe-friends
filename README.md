@@ -111,6 +111,8 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [终端极客流：agy CLI 命令行模式、-p 无头批处理与 SSH 远程开发](https://vibefriends.com/learn/antigravity/agy-cli-and-ssh)
   - [一人带一支团队：Subagents、/swarm 多智能体看板、/goal 与 /schedule](https://vibefriends.com/learn/antigravity/subagents-swarm-schedule)
   - [价格与额度账本：免费版够用吗？Pro / Ultra 套餐对比与真实消耗统计](https://vibefriends.com/learn/antigravity/pricing-plans-credits)
+  - [横向选型对比：Antigravity vs Claude Code vs Codex vs Cursor 怎么选](https://vibefriends.com/learn/antigravity/vs-claude-code-codex)
+  - [Antigravity 常见报错、TUI 卡死与账号风控防封速查手册](https://vibefriends.com/learn/antigravity/troubleshooting-and-ban)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
 
