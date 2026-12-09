@@ -115,11 +115,16 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [Antigravity 常见报错、TUI 卡死与账号风控防封速查手册](https://vibefriends.com/learn/antigravity/troubleshooting-and-ban)
   - [第 15 章：Antigravity 2.36–2.38 重磅新特性实战（定时同会话续跑、隐私打码与配额指示器）](https://vibefriends.com/learn/antigravity/app-v238-automation-privacy)
   - [第 16 章：Antigravity Python SDK（google-antigravity）与离线 LiteRT 模型编排](https://vibefriends.com/learn/antigravity/python-sdk-guide)
-  - [第 17 章：Antigravity（反重力）命令与快捷键速查手册（App / Web / agy CLI 全端按键与 31 条斜杠指令）](https://vibefriends.com/learn/antigravity/shortcuts-and-commands-cheatsheet)
+  - [第 17 章：Antigravity（反重力）命令与快捷键速查手册（App / Web / agy CLI 全端按键与 52 条斜杠指令）](https://vibefriends.com/learn/antigravity/shortcuts-and-commands-cheatsheet)
   - [第 18 章：Antigravity 2.39 重磅更新实战（自带 Gemini API Key、Git Worktree 分叉会话与 CLI 1.5.26）](https://vibefriends.com/learn/antigravity/app-v239-fork-byok-api-key)
+  - [第 19 章：Antigravity /rewind、Undo 与 /fork 实战（代码回滚、仅撤对话与平行分支试错）](https://vibefriends.com/learn/antigravity/rewind-undo-and-fork)
+  - [第 20 章：Antigravity /compact、/btw 与 /context 实战（上下文体检、定向压缩与只读旁路提问）](https://vibefriends.com/learn/antigravity/compact-btw-and-context)
+  - [第 21 章：Antigravity /statusline 深度定制实战（27 项 JSON 字段、真实上下文分母与 Prompt Cache 倒计时）](https://vibefriends.com/learn/antigravity/statusline-and-cache-ttl)
 - [Oh My Pi (omp) 中文实战手册 (Vibe Learn)](https://vibefriends.com/learn/oh-my-pi)
   - [Oh My Pi（omp）中文教程：它和原版 pi 有什么区别？5 分钟零门槛上手](https://vibefriends.com/learn/oh-my-pi)
-  - [omp 配置国产大模型（DeepSeek / GLM / Kimi / MiniMax / Qwen）与 models.yml 详解](https://vibefriends.com/learn/oh-my-pi/models-and-providers)
+  - [第 02 章：omp 绑定国内外模型实战（TUI /model 交互配置、国产服务商清单与日常切模）](https://vibefriends.com/learn/oh-my-pi/models-and-providers)
+  - [第 03 章：日常控场 6 个高频指令（/switch、/btw、/compact、/resume、/handoff 与 /tree 实战）](https://vibefriends.com/learn/oh-my-pi/tui-session-control)
+  - [第 11 章：进阶配置详解（models.yml、config.yml、自定义聚合网关与 7 层凭证优先级）](https://vibefriends.com/learn/oh-my-pi/config-and-models-yml)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
 
