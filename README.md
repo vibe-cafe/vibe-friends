@@ -120,6 +120,7 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [第 19 章：Antigravity /rewind、Undo 与 /fork 实战（代码回滚、仅撤对话与平行分支试错）](https://vibefriends.com/learn/antigravity/rewind-undo-and-fork)
   - [第 20 章：Antigravity /compact、/btw 与 /context 实战（上下文体检、定向压缩与只读旁路提问）](https://vibefriends.com/learn/antigravity/compact-btw-and-context)
   - [第 21 章：Antigravity /statusline 深度定制实战（27 项 JSON 字段、真实上下文分母与 Prompt Cache 倒计时）](https://vibefriends.com/learn/antigravity/statusline-and-cache-ttl)
+  - [第 22 章：Antigravity 团队版、企业版与 Gemini API 按量接入指南（Gemini Team / Workspace PAYG / Vertex AI）](https://vibefriends.com/learn/antigravity/business-teams-and-gemini-api)
 - [Oh My Pi (omp) 中文实战手册 (Vibe Learn)](https://vibefriends.com/learn/oh-my-pi)
   - [Oh My Pi（omp）中文教程：它和原版 pi 有什么区别？5 分钟零门槛上手](https://vibefriends.com/learn/oh-my-pi)
   - [第 02 章：omp 绑定国内外模型实战（TUI /model 交互配置、国产服务商清单与日常切模）](https://vibefriends.com/learn/oh-my-pi/models-and-providers)
