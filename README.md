@@ -125,6 +125,8 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [Oh My Pi（omp）中文教程：它和原版 pi 有什么区别？5 分钟零门槛上手](https://vibefriends.com/learn/oh-my-pi)
   - [第 02 章：omp 绑定国内外模型实战（TUI /model 交互配置、国产服务商清单与日常切模）](https://vibefriends.com/learn/oh-my-pi/models-and-providers)
   - [第 03 章：日常控场 6 个高频指令（/switch、/btw、/compact、/resume、/handoff 与 /tree 实战）](https://vibefriends.com/learn/oh-my-pi/tui-session-control)
+  - [第 04 章：多模型混跑与省钱路由（Roles、--plan / --smol 与 --prewalk 自动降级实战）](https://vibefriends.com/learn/oh-my-pi/role-routing-prewalk)
+  - [第 07 章：omp 接 Claude / Codex 订阅会封号吗？合规鉴权、API 替代与多账号 --profile 隔离](https://vibefriends.com/learn/oh-my-pi/claude-subscription-and-ban)
   - [第 11 章：进阶配置详解（models.yml、config.yml、自定义聚合网关与 7 层凭证优先级）](https://vibefriends.com/learn/oh-my-pi/config-and-models-yml)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
