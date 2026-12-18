@@ -128,6 +128,7 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [第 03 章：日常控场 6 个高频指令（/switch、/btw、/compact、/resume、/handoff 与 /tree 实战）](https://vibefriends.com/learn/oh-my-pi/tui-session-control)
   - [第 04 章：多模型混跑与省钱路由（Roles、--plan / --smol 与 --prewalk 自动降级实战）](https://vibefriends.com/learn/oh-my-pi/role-routing-prewalk)
   - [第 07 章：omp 接 Claude / Codex 订阅会封号吗？合规鉴权、API 替代与多账号 --profile 隔离](https://vibefriends.com/learn/oh-my-pi/claude-subscription-and-ban)
+  - [第 09 章：omp 配置 MCP、Skills 与 Marketplace 插件市场完全指南](https://vibefriends.com/learn/oh-my-pi/mcp-skills-marketplace)
   - [第 11 章：进阶配置详解（models.yml、config.yml、自定义聚合网关与 7 层凭证优先级）](https://vibefriends.com/learn/oh-my-pi/config-and-models-yml)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
