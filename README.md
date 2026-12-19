@@ -135,6 +135,7 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [第 10 章：代码手术刀（内置 eval、ast_edit、lsp、DAP 调试与 omp commit / git 精讲）](https://vibefriends.com/learn/oh-my-pi/ast-lsp-debug-eval)
   - [第 11 章：进阶配置详解（models.yml、config.yml、自定义聚合网关与 7 层凭证优先级）](https://vibefriends.com/learn/oh-my-pi/config-and-models-yml)
   - [第 12 章：远程 SSH 主机协同、--max-cost 预算熔断、Vibe Usage 统计与 -p 无头批处理](https://vibefriends.com/learn/oh-my-pi/remote-cost-and-headless)
+  - [第 13 章：跨会话长期记忆、checkpoint 回滚与 TypeScript Hooks／自定义扩展开发](https://vibefriends.com/learn/oh-my-pi/memory-hooks-and-extensions)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
 
