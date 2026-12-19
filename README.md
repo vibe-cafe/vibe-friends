@@ -137,6 +137,9 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [第 12 章：远程 SSH 主机协同、--max-cost 预算熔断、Vibe Usage 统计与 -p 无头批处理](https://vibefriends.com/learn/oh-my-pi/remote-cost-and-headless)
   - [第 13 章：跨会话长期记忆、checkpoint 回滚与 TypeScript Hooks／自定义扩展开发](https://vibefriends.com/learn/oh-my-pi/memory-hooks-and-extensions)
   - [第 14 章：omp 常见报错与卡顿排坑指南（长历史卡顿、Harmony 泄露、PI_NO_PTY 等）](https://vibefriends.com/learn/oh-my-pi/troubleshooting)
+- [Herdr 多机多 Agent 编排教程 (Vibe Learn)](https://vibefriends.com/learn/herdr)
+  - [Herdr 中文教程：Herdr 和 tmux 有什么区别？为什么重度 Vibe Coder 纷纷迁移](https://vibefriends.com/learn/herdr)
+  - [第 02 章：Herdr 全平台安装与更新指南（macOS、Linux 与 Windows 原生版避坑）](https://vibefriends.com/learn/herdr/install-macos-linux-windows)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
 
