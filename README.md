@@ -123,6 +123,8 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [第 22 章：Antigravity 团队版、企业版与 Gemini API 按量接入指南（Gemini Team / Workspace PAYG / Vertex AI）](https://vibefriends.com/learn/antigravity/business-teams-and-gemini-api)
   - [第 23 章：Antigravity CLI 1.6.0 重磅实战（Agent View 多会话分屏、agy server 后台常驻与 --hub 本地 Web UI）](https://vibefriends.com/learn/antigravity/cli-v16-agentview-server-hub)
   - [第 24 章：agy CLI 全命令精讲手册（17 个顶层子命令、启动参数与 57 条斜杠命令详解）](https://vibefriends.com/learn/antigravity/agy-cli-commands-guide)
+  - [第 25 章：agy CLI 源码级拆解：四层命令架构与 /learn 提示词全解](https://vibefriends.com/learn/antigravity/agy-cli-source-architecture-and-learn)
+  - [第 26 章：Antigravity /swarm 与 Orchestrator 本质区别全解：任务选型、搭配用法与 Token 额度实测](https://vibefriends.com/learn/antigravity/orchestrator-vs-swarm)
 - [Oh My Pi (omp) 中文实战手册 (Vibe Learn)](https://vibefriends.com/learn/oh-my-pi)
   - [Oh My Pi（omp）中文教程：它和原版 pi 有什么区别？5 分钟零门槛上手](https://vibefriends.com/learn/oh-my-pi)
   - [第 02 章：omp 绑定国内外模型实战（TUI /model 交互配置、国产服务商清单与日常切模）](https://vibefriends.com/learn/oh-my-pi/models-and-providers)
