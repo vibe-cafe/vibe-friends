@@ -150,6 +150,8 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [第 04 章：18 款主流 Coding Agent 接入全表：Claude Code、omp、agy、Codex 状态灯与续跑](https://vibefriends.com/learn/herdr/agent-integrations)
   - [第 05 章：Herdr 快捷键完全指南：告别繁琐 ctrl+b，一键开启无前缀（Prefix-free）丝滑切换](https://vibefriends.com/learn/herdr/keyboard-prefix-free)
   - [第 06 章：Herdr 0.9+ 杀手级功能：用 herdr machine 在单窗口收口多台远程电脑](https://vibefriends.com/learn/herdr/multi-machine-ssh)
+  - [第 07 章：远程连接硬核防掉线：Tailscale 固定 IP、公钥免密与 HostKeyAlias 解法](https://vibefriends.com/learn/herdr/tailscale-ssh-pitfalls)
+  - [第 08 章：用 Agent 指挥 Agent：herdr --skill、Socket API 与跨 Tab 自动交接复审](https://vibefriends.com/learn/herdr/socket-api-automation)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
 
