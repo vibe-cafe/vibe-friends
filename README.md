@@ -123,7 +123,7 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [第 22 章：Antigravity 团队版、企业版与 Gemini API 按量接入指南（Gemini Team / Workspace PAYG / Vertex AI）](https://vibefriends.com/learn/antigravity/business-teams-and-gemini-api)
   - [第 23 章：Antigravity CLI 1.6.0 重磅实战（Agent View 多会话分屏、agy server 后台常驻与 --hub 本地 Web UI）](https://vibefriends.com/learn/antigravity/cli-v16-agentview-server-hub)
   - [第 24 章：agy CLI 全命令精讲手册（17 个顶层子命令、启动参数与 57 条斜杠命令详解）](https://vibefriends.com/learn/antigravity/agy-cli-commands-guide)
-  - [第 25 章：agy CLI 源码级拆解：四层命令架构与 /learn 提示词全解](https://vibefriends.com/learn/antigravity/agy-cli-source-architecture-and-learn)
+  - [第 25 章：Antigravity /learn 深度实战：把日常纠偏变成越用越顺手的项目规则与技能（附 agy 四类命令原理）](https://vibefriends.com/learn/antigravity/agy-cli-source-architecture-and-learn)
   - [第 26 章：Antigravity /swarm 与 Orchestrator 本质区别全解：任务选型、搭配用法与 Token 额度实测](https://vibefriends.com/learn/antigravity/orchestrator-vs-swarm)
   - [第 27 章：Gemini Helium 深度指南（核心基准、API 价格、8,501 次 Prompt Cache 实测与 Antigravity 配置）](https://vibefriends.com/learn/antigravity/gemini-helium-guide)
   - [第 28 章：Antigravity Mobile 手机版教程（iOS/Android 远程控场、Remote Agents 与权限边界）](https://vibefriends.com/learn/antigravity/antigravity-mobile-guide)
