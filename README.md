@@ -127,6 +127,8 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [第 26 章：Antigravity /swarm 与 Orchestrator 本质区别全解：任务选型、搭配用法与 Token 额度实测](https://vibefriends.com/learn/antigravity/orchestrator-vs-swarm)
   - [第 27 章：Gemini Helium 深度指南（核心基准、API 价格、8,501 次 Prompt Cache 实测与 Antigravity 配置）](https://vibefriends.com/learn/antigravity/gemini-helium-guide)
   - [第 28 章：Antigravity Mobile 手机版教程（iOS/Android 远程控场、Remote Agents 与权限边界）](https://vibefriends.com/learn/antigravity/antigravity-mobile-guide)
+  - [第 29 章：agy CLI /swarm 实战手册（隐藏角色、拆任务与验收最佳实践）](https://vibefriends.com/learn/antigravity/swarm-practice-guide)
+  - [第 30 章：Antigravity Apps 云端部署实战（零信用卡托管 10 个 Cloud Run 全栈应用与 .cloud.run 域名）](https://vibefriends.com/learn/antigravity/antigravity-apps-cloud-run)
 - [Oh My Pi (omp) 中文实战手册 (Vibe Learn)](https://vibefriends.com/learn/oh-my-pi)
   - [Oh My Pi（omp）中文教程：它和原版 pi 有什么区别？5 分钟零门槛上手](https://vibefriends.com/learn/oh-my-pi)
   - [第 02 章：omp 绑定国内外模型实战（TUI /model 交互配置、国产服务商清单与日常切模）](https://vibefriends.com/learn/oh-my-pi/models-and-providers)
