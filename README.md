@@ -164,6 +164,8 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
 - [Orca ADE 多智能体工作区教程 (Vibe Learn)](https://vibefriends.com/learn/orca)
   - [Orca ADE 中文教程：它和 Herdr、Cursor、Claude Code 有什么区别？12 章实战路线图](https://vibefriends.com/learn/orca)
   - [第 02 章：Orca ADE 全平台安装、macOS/Linux 踩坑与 Conductor 无损迁移实战](https://vibefriends.com/learn/orca/install-and-first-session)
+  - [第 03 章：Worktree 生命周期、orca.yaml 脚本与 .worktreeinclude 秘钥自动拷贝](https://vibefriends.com/learn/orca/worktrees-and-orca-yaml)
+  - [第 04 章：42 款 Agent 预置接入与 Agent Permissions（Yolo vs Manual）安全边界](https://vibefriends.com/learn/orca/agent-integrations-and-permissions)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
 
