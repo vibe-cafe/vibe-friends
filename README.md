@@ -161,6 +161,9 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [第 10 章：手机看 Herdr 按钮难按、切屏尺寸乱？搭配远程工作台丝滑触控与桌面介入](https://vibefriends.com/learn/herdr/mobile-and-remote-desktop)
   - [第 11 章：config.toml 全字段精讲：侧栏布局、阻塞通知、主题配色与无损热重载](https://vibefriends.com/learn/herdr/configuration-and-themes)
   - [第 12 章：Herdr 常见故障排查手册（herdr 与 hc 混淆、oh-my-zsh 吞首字母、! auth 恢复）](https://vibefriends.com/learn/herdr/troubleshooting)
+- [Orca ADE 多智能体工作区教程 (Vibe Learn)](https://vibefriends.com/learn/orca)
+  - [Orca ADE 中文教程：它和 Herdr、Cursor、Claude Code 有什么区别？12 章实战路线图](https://vibefriends.com/learn/orca)
+  - [第 02 章：Orca ADE 全平台安装、macOS/Linux 踩坑与 Conductor 无损迁移实战](https://vibefriends.com/learn/orca/install-and-first-session)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
 
