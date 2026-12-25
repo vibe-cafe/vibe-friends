@@ -168,6 +168,8 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [第 04 章：42 款 Agent 预置接入与 Agent Permissions（Yolo vs Manual）安全边界](https://vibefriends.com/learn/orca/agent-integrations-and-permissions)
   - [第 05 章：Native Chat UI、Tabs / Panes 分屏与工作区内置浏览器联调实战](https://vibefriends.com/learn/orca/chat-ui-splits-and-browser)
   - [第 06 章：Annotate AI Diff 划选批注返修与 Commit / GitHub PR 一站式交付](https://vibefriends.com/learn/orca/diff-review-and-github-pr)
+  - [第 07 章：SSH Worktrees 与 Windows WSL2 宿主实战：把重活丢给 GPU 机和主力机](https://vibefriends.com/learn/orca/ssh-targets-and-wsl-hosts)
+  - [第 08 章：Remote Orca Server、Tailscale 配对与 iOS / Android 移动端续控指南](https://vibefriends.com/learn/orca/remote-servers-and-mobile)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
 
