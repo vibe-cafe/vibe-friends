@@ -172,6 +172,8 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [第 08 章：Remote Orca Server、Tailscale 配对与 iOS / Android 移动端续控指南](https://vibefriends.com/learn/orca/remote-servers-and-mobile)
   - [第 09 章：Cloud VM 按需沙盒实战：接入 Vercel Sandbox、Fly、Modal 与本地 Docker](https://vibefriends.com/learn/orca/cloud-vms-and-environments)
   - [第 10 章：orca CLI 全命令精讲与 agent-context 自动化驱动浏览器和终端](https://vibefriends.com/learn/orca/cli-and-agent-context)
+  - [第 11 章：Orca Bots 与 Plugins 扩展系统：Slack / GitHub / Linear 触发与自定义面板](https://vibefriends.com/learn/orca/bots-and-plugins)
+  - [第 12 章：Orca 常见故障排查手册：端口与环境变量、WSL 迁移、签名更新与 ZCode TUI 问题](https://vibefriends.com/learn/orca/troubleshooting-and-faq)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
 
