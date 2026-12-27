@@ -174,6 +174,21 @@ Posts marked as $999 Club–only show a placeholder title (`[$999 Club 会员专
   - [第 10 章：orca CLI 全命令精讲与 agent-context 自动化驱动浏览器和终端](https://vibefriends.com/learn/orca/cli-and-agent-context)
   - [第 11 章：Orca Bots 与 Plugins 扩展系统：Slack / GitHub / Linear 触发与自定义面板](https://vibefriends.com/learn/orca/bots-and-plugins)
   - [第 12 章：Orca 常见故障排查手册：端口与环境变量、WSL 迁移、签名更新与 ZCode TUI 问题](https://vibefriends.com/learn/orca/troubleshooting-and-faq)
+- [OpenAI Codex CLI 实战手册 (Vibe Learn)](https://vibefriends.com/learn/codex)
+  - [Codex CLI 0.180.0 中文教程：302 MB 单二进制里的四层架构与 14 章路线图](https://vibefriends.com/learn/codex)
+  - [第 02 章：Codex CLI 全平台安装、Windows 沙箱卡死处理与 4 种登录方式（0.180.0）](https://vibefriends.com/learn/codex/install-windows-and-login)
+  - [第 03 章：Codex CLI 首次交互闭环与 26 CLI / 68 斜杠命令全图谱（0.180.0）](https://vibefriends.com/learn/codex/first-session-and-slash-commands)
+  - [第 04 章：Codex CLI 提示词装配与 AGENTS.md 实战：模型到底看到了什么](https://vibefriends.com/learn/codex/agents-md-and-prompt-assembly)
+  - [第 05 章：Codex CLI config.toml、Profiles 与 255 个 Feature Flags 实战](https://vibefriends.com/learn/codex/config-toml-profiles-and-features)
+  - [第 06 章：Codex CLI 15 款内置模型、第三方 API 与本地 OSS 实战](https://vibefriends.com/learn/codex/models-third-party-api-and-oss)
+  - [第 07 章：Codex CLI 配额窗口、限流机制与防封号实战](https://vibefriends.com/learn/codex/quotas-rate-limits-and-ban-defense)
+  - [第 08 章：Codex CLI 沙箱、审批与 Guardian 自动审查实战（0.180.0）](https://vibefriends.com/learn/codex/sandbox-approvals-and-guardian)
+  - [第 09 章：Codex CLI 扩展生态：Skills、Plugins、MCP、Hooks 与 Memories/Goals（0.180.0）](https://vibefriends.com/learn/codex/skills-plugins-and-mcp)
+  - [第 10 章：Codex CLI Code Mode（V8 编排）与 Multi-Agent 多代理架构（0.180.0）](https://vibefriends.com/learn/codex/code-mode-and-multi-agent)
+  - [第 11 章：Codex CLI 无头自动化实战：codex exec、代码审查与 CI 流水线指南](https://vibefriends.com/learn/codex/codex-exec-review-and-ci)
+  - [第 12 章：Codex 桌面端、Codex Cloud 与 app-server JSON-RPC 2.0 协议实战](https://vibefriends.com/learn/codex/desktop-app-cloud-and-app-server)
+  - [第 13 章：横向选型对比：OpenAI Codex vs Claude Code、Antigravity 与 omp 怎么选](https://vibefriends.com/learn/codex/vs-claude-code-antigravity-omp)
+  - [第 14 章：Codex CLI 故障排查与 codex doctor 体检手册（0.180.0）](https://vibefriends.com/learn/codex/troubleshooting-and-doctor)
 - [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) — the `/vibe-usage` skill + CLI that tracks AI token spend
 - [Vibe Usage Mac app](https://github.com/vibe-cafe/vibe-usage-app) — menu-bar usage tracker
 
